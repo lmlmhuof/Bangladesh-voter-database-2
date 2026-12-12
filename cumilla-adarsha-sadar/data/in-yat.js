@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yat"]={"yato":[2307,489358,1883]};

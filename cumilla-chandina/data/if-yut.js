@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yut"]={"yuthishtiro":[235628,2454]};

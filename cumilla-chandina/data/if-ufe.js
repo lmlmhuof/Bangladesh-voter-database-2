@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ufe"]={"ufento":[275031]};

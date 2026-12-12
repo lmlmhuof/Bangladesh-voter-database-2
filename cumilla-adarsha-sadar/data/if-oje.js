@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oje"]={"ojedo":[290755,206821]};

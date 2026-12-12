@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bub"]={"bubulo":[19580,52695],"bubono":[128356]};

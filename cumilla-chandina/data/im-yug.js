@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:yug"]={"yugomayo":[17867,23925,61300,275,31316,168839],"yugolo":[122344],"yugo":[195119,108404,1]};

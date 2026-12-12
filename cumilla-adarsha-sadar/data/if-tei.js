@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tei"]={"teilaro":[276740,9206,685]};

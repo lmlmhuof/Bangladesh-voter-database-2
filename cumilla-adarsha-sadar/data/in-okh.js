@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:okh"]={"okhilo":[14568,31186,55638,8092,70527,441991,22090],"okhotonino":[78750]};

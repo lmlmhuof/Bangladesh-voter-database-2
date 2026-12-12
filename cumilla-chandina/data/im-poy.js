@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:poy"]={"poyo":[5542,35791,39136,84367,110406,51848]};

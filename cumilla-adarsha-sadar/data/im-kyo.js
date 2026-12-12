@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kyo"]={"kyonu":[480035]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ate"]={"ate":[163929,287938]};

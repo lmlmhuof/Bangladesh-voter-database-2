@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bit"]={"bitu":[44523],"bitanuro":[84687],"bitono":[102627,2546,64068,270095]};

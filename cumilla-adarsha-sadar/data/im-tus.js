@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tus"]={"tusto":[40806,5211,260692],"tushiyo":[98085,1982,1,77,56932,449439]};

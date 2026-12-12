@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mop"]={"mopofero":[94908],"mopoho":[140930,402637],"mopijuro":[260586],"mopejjolo":[270426],"mopijulo":[441386,155275,644],"mopijo":[449994,141884,16093,6642],"mopu":[466548],"mopono":[567184]};

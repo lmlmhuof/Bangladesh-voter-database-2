@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yuk"]={"yukto":[45008,37358,9034]};

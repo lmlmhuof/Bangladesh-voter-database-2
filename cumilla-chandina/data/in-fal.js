@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fal"]={"faloguni":[9411,151768,16916],"falguni":[14762,9170,223496,38441],"faloguno":[266929]};

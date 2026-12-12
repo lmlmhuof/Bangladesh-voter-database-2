@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:osm"]={"osmano":[88413,1706,7668]};

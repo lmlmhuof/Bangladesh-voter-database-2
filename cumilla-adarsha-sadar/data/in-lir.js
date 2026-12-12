@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lir"]={"lira":[48579,29188,371993,20489]};

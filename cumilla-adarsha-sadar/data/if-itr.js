@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:itr"]={"itratulo":[89373,932,227],"itriso":[383384]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mou"]={"mousumi":[3496,32686,5585,4509,19022,1403,66873,44826],"moulika":[4014],"mousomi":[36403],"mou":[65456,808],"moulo":[102170],"moujunero":[122694],"mourero":[139915],"moufulo":[200321,24594],"mouliko":[283708],"mouneka":[318471]};

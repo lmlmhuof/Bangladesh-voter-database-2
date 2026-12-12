@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ifr"]={"ifrahimuro":[235185],"ifrato":[488816,345]};

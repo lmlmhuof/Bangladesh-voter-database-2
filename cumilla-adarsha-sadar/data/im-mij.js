@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mij"]={"mijanero":[108023,177202],"miji":[132804,120501,77582,18536,102276],"mijano":[140667,2688,50011,145208,81404,63041,445,5985],"mijanenonecha":[150670],"mijajero":[163506],"mijono":[191985],"mijona":[209407],"mijonero":[285119],"mijobaunnecha":[288861],"mijunero":[402830]};

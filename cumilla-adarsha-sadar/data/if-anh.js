@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:anh"]={"anhoro":[415033,2]};

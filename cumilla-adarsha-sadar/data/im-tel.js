@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tel"]={"telama":[48172,350586,93686],"telu":[207969],"tela":[341568]};

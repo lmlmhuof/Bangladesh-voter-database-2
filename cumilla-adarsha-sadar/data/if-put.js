@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:put"]={"putulo":[59279,147546,116,158933,17078,525,3492,6518],"putono":[64083],"putu":[79514]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rem"]={"remono":[159225],"remu":[193022],"remoto":[228555,152575]};

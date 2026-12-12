@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:din"]={"dino":[49428],"dinobaro":[142073],"dina":[250909,409,43886]};

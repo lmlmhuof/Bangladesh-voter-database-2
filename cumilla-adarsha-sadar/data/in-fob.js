@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fob"]={"fobasoshirino":[210709]};

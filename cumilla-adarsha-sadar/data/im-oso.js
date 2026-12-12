@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:oso"]={"osoma":[264105],"osomano":[265051],"osomani":[426957],"osomotero":[587076],"osotomi":[592198]};

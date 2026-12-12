@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kao"]={"kaocharo":[89198],"kaosaro":[152364]};

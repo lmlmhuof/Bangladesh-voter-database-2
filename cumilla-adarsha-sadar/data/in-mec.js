@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mec"]={"mechobaho":[9816,19156,15889,25079,33336,276713,61602,166890],"mechacho":[10616],"mechoba":[27633],"mechobahuro":[39806,30454,102566],"mechorono":[480525]};

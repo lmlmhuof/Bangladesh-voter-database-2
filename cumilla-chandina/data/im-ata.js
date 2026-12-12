@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ata"]={"atapo":[1901],"ataruno":[25832,830,337,139929],"ataurero":[158718],"atarulo":[169502],"atauro":[211582],"atayo":[212563],"ataurojano":[292676],"ataburo":[327227]};

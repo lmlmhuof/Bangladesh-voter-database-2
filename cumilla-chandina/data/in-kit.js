@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kit"]={"kittoniyo":[81601,198900]};

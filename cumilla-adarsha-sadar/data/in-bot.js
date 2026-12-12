@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bot"]={"botai":[28508],"botti":[42152,113382],"botu":[50453,464980],"botulo":[123960,14964],"boti":[191976],"botuta":[353024]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tac"]={"tachiro":[1937],"tacholimo":[3427,288407],"tachido":[4181,208943],"tacholamo":[18503],"tacholima":[74577],"tachadduko":[220497,1],"tachulo":[268454],"tachoto":[280433],"tachokino":[311813,580]};

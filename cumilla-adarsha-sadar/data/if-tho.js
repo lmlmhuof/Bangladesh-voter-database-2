@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tho"]={"thoyo":[9908,1424,1,82655,78227],"thoroshedo":[240035],"thoiongogyo":[270175]};

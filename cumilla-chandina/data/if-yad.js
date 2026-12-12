@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yad"]={"yadobo":[47409,687,131263,70745,7215,1,26642]};

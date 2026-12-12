@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bar"]={"bareyo":[12432],"bareko":[52390,192619],"barofulo":[59069],"bariyo":[118198],"bari":[147371,898,4629,24,29715],"bara":[286011],"baro":[324219]};

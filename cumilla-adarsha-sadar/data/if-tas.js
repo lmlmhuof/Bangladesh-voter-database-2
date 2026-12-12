@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tas"]={"tasolimo":[126505,8701],"tasolimuro":[354669],"tasoru":[388708]};

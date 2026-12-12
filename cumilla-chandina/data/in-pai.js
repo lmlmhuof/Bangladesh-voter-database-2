@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pai"]={"pailoto":[46623],"paimo":[114754],"paima":[129697,2134,8918,654,77540,11756],"paino":[139200,1,23,26,63,246,239],"pairono":[194872],"pairuno":[238929]};

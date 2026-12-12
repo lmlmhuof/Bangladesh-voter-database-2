@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kun"]={"kunjobala":[26197],"kunjo":[69144],"kundu":[81581],"kuncha":[151065],"kuncho":[177277,92168],"kuntolo":[179309],"kuno":[261190]};

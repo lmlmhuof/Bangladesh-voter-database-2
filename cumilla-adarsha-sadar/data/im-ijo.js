@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ijo"]={"ijonero":[20287,356126],"ijotonnecha":[127183],"ijojotero":[168817],"ijodari":[178146],"ijoni":[272759,169230],"ijodani":[371430,260,1],"ijojuni":[487798],"ijojotennecha":[610479,33198],"ijoti":[624768]};

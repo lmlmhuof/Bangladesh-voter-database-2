@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:boc"]={"bochiro":[59497,127269,99230,857],"bochoro":[88268,19775,1986,3062,2,60760,112144],"bochchu":[304727]};

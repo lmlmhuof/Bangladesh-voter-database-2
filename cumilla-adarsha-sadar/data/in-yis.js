@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yis"]={"yishu":[31367,29566,12097]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bot"]={"botama":[16479],"boti":[20857,41094,34294,25797,81889,23630,1],"botulo":[128485],"botono":[178124],"botuni":[197741],"botti":[283513,16715]};

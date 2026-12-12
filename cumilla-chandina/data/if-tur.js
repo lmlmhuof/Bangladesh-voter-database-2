@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tur"]={"turabo":[8841,107266,84644,119990],"turubo":[30946],"turobo":[30948]};

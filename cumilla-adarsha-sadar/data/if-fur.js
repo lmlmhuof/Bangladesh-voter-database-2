@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fur"]={"furokano":[73266,281975,50816,1,80871],"furo":[186242,311567],"furaji":[583245],"furono":[621136]};

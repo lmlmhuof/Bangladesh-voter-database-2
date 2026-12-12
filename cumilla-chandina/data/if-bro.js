@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bro"]={"brojendro":[38871,362,2419,135158,90672,7596,27415,25557],"brojobasi":[49861,250479],"brormo":[81598],"brojo":[166553],"brojeno":[179552],"brojosunduro":[203846],"brojesboro":[269523],"broyendro":[286076,1]};

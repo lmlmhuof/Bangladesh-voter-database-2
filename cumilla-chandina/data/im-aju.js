@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aju"]={"ajuruma":[30183],"aju":[43356,85580,1188,64716,38542,62165,13033],"ajurero":[114901],"ajuda":[163012,751,47,67194],"ajumara":[168076],"ajumo":[181837],"ajuno":[206273],"ajumano":[223400],"ajuruda":[256686,1],"ajudero":[258589],"ajufa":[259538,38580],"ajuba":[273283],"ajubano":[275217],"ajuyo":[315377]};

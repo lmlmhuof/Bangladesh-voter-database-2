@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dai"]={"daiyo":[108780,93413],"daimoddino":[143623,4816,3807,50]};

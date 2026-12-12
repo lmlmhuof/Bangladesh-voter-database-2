@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kok"]={"kokorunecha":[35831],"kokurula":[112740],"kokurulero":[124245,118219],"kokila":[194618,55483],"kokulo":[287158],"kokurulennecha":[319239,1833]};

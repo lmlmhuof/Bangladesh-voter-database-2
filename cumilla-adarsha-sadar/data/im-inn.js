@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:inn"]={"innote":[71458],"innotennecha":[71460],"innatennecha":[75447],"innotero":[76610]};
