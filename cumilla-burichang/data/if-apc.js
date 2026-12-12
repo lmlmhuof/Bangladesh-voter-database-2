@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:apc"]={"apcharo":[51954],"apchoro":[249343]};

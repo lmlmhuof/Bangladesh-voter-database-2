@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:inj"]={"injiniyo":[81069,72264,6607]};

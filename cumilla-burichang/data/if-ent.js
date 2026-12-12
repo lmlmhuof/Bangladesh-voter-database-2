@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ent"]={"entajo":[68736,106,52,61,595]};

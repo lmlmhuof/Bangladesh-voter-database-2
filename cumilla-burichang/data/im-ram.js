@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ram"]={"ramomala":[32488,105178],"ramuyo":[35685],"ramu":[43096,232392,151430],"rameda":[53052],"ramina":[78895],"rama":[177171],"ramuja":[351018],"ramena":[397267],"ramija":[437342]};

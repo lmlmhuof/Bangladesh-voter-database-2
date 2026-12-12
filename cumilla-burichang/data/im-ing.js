@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ing"]={"ingorejero":[117311,162843,43465,139629],"ingorajero":[276070,1379,33642,4432,11,17290,34514,91980,2079,10772],"ingorajennecha":[359119]};

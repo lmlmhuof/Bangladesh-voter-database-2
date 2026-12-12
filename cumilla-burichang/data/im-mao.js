@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mao"]={"maoyo":[43755,88,111898,52617,1322,57,236812],"maofu":[290504]};

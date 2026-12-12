@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:baj"]={"baja":[215439],"bajoluro":[305151],"bajjako":[306787,15836,55323]};

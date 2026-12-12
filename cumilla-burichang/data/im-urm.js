@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:urm"]={"urmi":[71025,28450,68702,223481],"urmiyo":[466016,1]};

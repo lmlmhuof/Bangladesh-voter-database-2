@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dob"]={"dobonatho":[117201,37260],"dobondro":[120425],"dobi":[224023,248924],"dobiro":[275519,78775,73283],"dobolo":[353719],"dobiru":[465059]};

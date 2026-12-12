@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aic"]={"aicho":[120552,95254,2,1,980,375,385,297,14,186],"aichano":[459690]};

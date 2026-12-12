@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ifo"]={"ifotekharo":[25139,56969,123205,51924,17676],"ifotekhoro":[275597],"ifoteharo":[416907,430]};

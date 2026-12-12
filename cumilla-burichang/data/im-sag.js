@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sag"]={"sagora":[115918],"sagorika":[123810,46763,11985],"sagorero":[139752],"sagera":[439006]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rem"]={"remujero":[39174],"remoda":[230652,80],"remina":[261184]};

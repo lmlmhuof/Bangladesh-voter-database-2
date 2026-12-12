@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kou"]={"koushiko":[28140,18577,35,49234,29083,27310,50493,4167,10174,58416],"koushoro":[28383],"koucharo":[79535,26378,4210,243113],"kouhinuro":[123602],"koushi":[244281],"koushika":[284153],"kousholyo":[375463]};

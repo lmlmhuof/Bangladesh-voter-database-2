@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bak"]={"bakaro":[182934],"baksona":[353500],"bakiyo":[373431,1274],"bakiba":[464659]};

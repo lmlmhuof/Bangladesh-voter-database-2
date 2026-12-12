@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:boj"]={"bojona":[10088],"bojjobero":[10849],"bojonnesa":[120139],"bojano":[147656],"bojubala":[163674],"boju":[164166],"bojono":[192119,111228,73543,46203],"bojobasi":[298491,54069],"bojendro":[332689],"bojjorero":[367100],"bojobashi":[441151],"bojoluro":[452722]};

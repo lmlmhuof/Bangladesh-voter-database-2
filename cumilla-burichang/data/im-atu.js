@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:atu"]={"atuno":[25453,17463,41887,68989,2171,73099,5463,42531,90930,48996,3389],"atulo":[58777],"aturu":[59573],"aturennecha":[66308],"atunnecha":[104738,37144,81138,207527],"atushi":[236328,78677,123287],"aturo":[249845],"atushiro":[371214],"atunonecha":[383303],"aturunnesa":[421838],"atu":[439834],"aturero":[461218]};

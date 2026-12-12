@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ele"]={"elemojano":[22808,97005,2,14,3,23598,10414,40417,1214,15794,180234],"eleko":[62623,72234],"elemo":[97539,55313],"elekojano":[154021,166968,360],"elecha":[163331],"elejano":[188611],"elemeno":[198098],"elebennecha":[351497],"elero":[365207],"elemuno":[441453],"eleja":[452157,10661]};
