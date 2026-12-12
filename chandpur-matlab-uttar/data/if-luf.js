@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:luf"]={"lufote":[54750,204384],"lufota":[96022]};

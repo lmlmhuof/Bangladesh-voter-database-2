@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pai"]={"paiko":[3294],"paishinu":[19347],"paima":[19792,138469,2247,160],"paija":[125264,30899]};

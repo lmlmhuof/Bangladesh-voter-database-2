@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:huk"]={"hukumo":[169208,52012,1417,13,6120]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fok"]={"fokitono":[8092],"fokituno":[8154],"fokiro":[107363,18125,90112],"fokoruno":[137398,27925,727,3137,9173,34035,3030,56779],"fokorono":[154523,9777],"fokhorono":[157309,49562],"fokorullecha":[169507,908,37461],"fokirono":[170249],"fokhoruno":[214534,3222,1,8,7],"fokoreno":[214847],"fokhorullecha":[215385],"fokuruno":[232761]};

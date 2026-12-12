@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tuy"]={"tuyor":[16685,71,153,60020]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mur"]={"muro":[4773,7829,62134,38719,2806,32406,13092,43291,16877],"muroshida":[7926,78221,72,149672],"murosheda":[65259,61309,19210,69612,11005],"murochena":[98216],"murodhoni":[130018],"murojahano":[147868],"murojubano":[155376],"murotuja":[183487],"muru":[227161,7960],"murosida":[269739]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yak"]={"yakari":[160691,72118,1020]};

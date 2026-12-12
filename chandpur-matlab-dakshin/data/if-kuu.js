@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kuu"]={"kuuto":[46979,11774,106,144682]};

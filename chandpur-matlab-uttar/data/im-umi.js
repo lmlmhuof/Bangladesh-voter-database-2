@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:umi"]={"umirla":[64595,1294,48589,73019,164,67,59695,25145],"umir":[81989,202352,493],"umija":[173254],"umirra":[187662],"umirlo":[187666],"umirlarani":[187667]};

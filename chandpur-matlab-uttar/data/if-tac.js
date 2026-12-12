@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tac"]={"tachero":[143660,18131],"tachomiro":[187248]};

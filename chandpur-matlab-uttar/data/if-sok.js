@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sok"]={"sokoro":[8101],"sokiulya":[10215],"sokochano":[16976],"sokodaro":[26729,61365],"sokeno":[58139],"sokaro":[109593,139915,4902],"sokha":[111799,40],"sokilo":[160254,671],"sokoto":[165887,52,44402],"sokali":[186616],"sokandoro":[210984,22766],"sokantoro":[235701]};

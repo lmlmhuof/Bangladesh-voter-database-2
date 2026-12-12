@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ops"]={"opsishboro":[90265,157127],"opsi":[110628]};

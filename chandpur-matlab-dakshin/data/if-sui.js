@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sui"]={"suijai":[19347]};

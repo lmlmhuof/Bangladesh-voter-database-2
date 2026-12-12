@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mog"]={"mogobulo":[146760,49646]};

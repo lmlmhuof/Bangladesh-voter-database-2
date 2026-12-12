@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tin"]={"tina":[212466,212],"tino":[219119]};

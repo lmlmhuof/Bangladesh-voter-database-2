@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mat"]={"matoboro":[1338,1,23,77,128946,139069],"matabboro":[39738,12431],"mattoho":[95491],"matolubo":[122620,19997,23818],"matoluburo":[145031,6931,7877,2979,29819],"matonggo":[173905,73821,1404],"matufa":[220289],"matonggi":[249043],"matoluba":[264691],"matolufa":[271537],"mathu":[274274]};

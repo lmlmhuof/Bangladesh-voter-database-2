@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:loc"]={"lochai":[189964,20077]};

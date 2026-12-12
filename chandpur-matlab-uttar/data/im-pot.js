@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pot"]={"potima":[39066,174187],"potrojano":[97275],"poti":[109485,40863,37234,61004,2,673,26948,10006],"pothibha":[128642],"potuna":[275864]};

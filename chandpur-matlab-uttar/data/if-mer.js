@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mer"]={"merajono":[6635],"meru":[72651,31464,23972,6428,638,836,15731,74559],"merumalo":[118285],"merajo":[272605,17246,541]};

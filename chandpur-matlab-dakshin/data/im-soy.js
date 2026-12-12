@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:soy"]={"soyor":[9787,90292,12518,22748,66736],"soyorbanu":[103702]};

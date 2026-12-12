@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rif"]={"rifato":[1929],"rifola":[109919,3816,230,75],"rifuli":[122536],"rifala":[127606],"rifi":[225084]};

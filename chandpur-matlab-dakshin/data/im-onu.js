@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:onu"]={"onu":[2657,6472,4,21466,9570,37636,17528],"onupoma":[15825],"onuradha":[18402],"onuta":[18427],"onuproma":[33921],"onufa":[75791,37426,69049],"onuro":[87651],"onuprobha":[141026],"onufero":[162269],"onupa":[177993]};

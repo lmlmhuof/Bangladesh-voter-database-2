@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eko"]={"ekopaloddi":[1363],"ekochonto":[4607],"ekopalo":[8555,14278,6,456,610],"eko":[11818,125739,67502],"ekofalo":[23477],"ekoramo":[56749,125789,1190],"ekolacho":[62357],"ekoramulo":[68704,16735,104687],"ekobo":[137742],"ekoto":[144216],"ekokaboboro":[167423],"ekobbaro":[196801]};

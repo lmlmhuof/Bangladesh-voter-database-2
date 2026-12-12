@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mus"]={"mushorato":[10326],"mushila":[10479],"mushirda":[13512,4186,15062,620,48783,10676,11260,2,39,31716,8619,32625],"mushu":[14364,161154],"musu":[23820,101,159100],"musherda":[33126],"musuda":[54620],"mushora":[60572],"musoho":[145360],"musa":[145362,21,1283,9],"musammodo":[200668,25],"musammoto":[204993]};

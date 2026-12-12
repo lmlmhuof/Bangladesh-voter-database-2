@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:soj"]={"sojaboddino":[626],"soji":[4081],"sojabuddino":[28202],"sojiro":[32265],"sojibo":[39345,48948,5501,3259,84119,16,33402],"soja":[40183,229],"sojolo":[64688,159094,24138,17852],"sojamuddino":[82800],"sojoni":[111740,30],"sojato":[141644,123322],"sojorto":[166278],"sojibulo":[226073],"sojjito":[274714]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tri"]={"trisho":[3310],"trinatho":[98643],"trina":[140478]};

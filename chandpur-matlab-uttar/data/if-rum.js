@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rum"]={"rumi":[7895,122870,296,359,100821,125],"rumano":[8689,33072,84806],"rumtomo":[65446],"rumo":[133949],"rumosahebo":[136618],"rumeto":[281842]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bur"]={"buro":[26759,75458,9148,87080],"burohanuddino":[75412],"burujo":[135993],"burohano":[180182,26212]};

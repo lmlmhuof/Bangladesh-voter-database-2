@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aut"]={"autaro":[231044,37716]};

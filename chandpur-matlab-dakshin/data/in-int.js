@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:int"]={"intekhabo":[16564],"inti":[37783],"intajo":[68173,7244],"intija":[75085,80243]};

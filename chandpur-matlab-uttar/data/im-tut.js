@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tut"]={"tutulo":[110709],"tutuno":[110872],"tuta":[274111]};

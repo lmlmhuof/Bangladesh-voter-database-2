@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kic"]={"kichomoto":[42106,43207,4906,20471,334,759,78619]};

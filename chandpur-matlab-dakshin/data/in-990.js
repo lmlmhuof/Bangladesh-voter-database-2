@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:990"]={"990":[123500,26420]};

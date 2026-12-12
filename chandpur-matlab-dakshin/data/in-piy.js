@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:piy"]={"piyusho":[6317,18930,52995,63268,129,38716]};

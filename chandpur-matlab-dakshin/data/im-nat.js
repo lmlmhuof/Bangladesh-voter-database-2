@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nat"]={"natho":[17105,87987,50059,788,79,125],"natoki":[136829]};

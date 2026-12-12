@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hat"]={"hatu":[14536],"hatimuno":[56971,53926,7464,38354],"hatimero":[57834,16095,302,1,1,10491,1467,1,14,24367],"hatima":[70300],"hatemuno":[89173],"hatemero":[108612],"hatemenecha":[110332],"hatimellecha":[110407],"hatime":[110408],"hatimaro":[112554],"hatomero":[137442],"hatto":[155478],"hatuno":[160959,31160]};

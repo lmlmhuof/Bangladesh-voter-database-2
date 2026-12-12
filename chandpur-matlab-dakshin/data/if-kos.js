@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kos"]={"koshemo":[14936,48443],"kosoruddino":[18492],"koshto":[29628],"kosoro":[94922],"koshadhoro":[97738]};

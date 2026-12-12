@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dtt"]={"dtto":[45073,86717,9972]};

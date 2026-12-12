@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nos"]={"nosi":[41995,120948,1,1,60947,1144,25257],"nosima":[89765],"nosika":[104568],"nosecha":[201199,13999],"nosufa":[209363],"nosarobanu":[238376]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hai"]={"haifolo":[921],"haina":[28108],"haishobala":[104981],"haisa":[140010],"hailo":[162241,509,105,15747,11012,1242,5603,1,3,13],"haisyo":[180342]};

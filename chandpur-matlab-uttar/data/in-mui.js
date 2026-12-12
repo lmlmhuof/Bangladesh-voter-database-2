@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mui"]={"muino":[8505,189172],"muinuddino":[116648,49469],"muinulo":[246283]};

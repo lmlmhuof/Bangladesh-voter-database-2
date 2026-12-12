@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gir"]={"girindro":[38331,613,24109],"girisho":[64189,85423,99219,26051],"giro":[115062,136466],"giriso":[248774],"giri":[258417]};

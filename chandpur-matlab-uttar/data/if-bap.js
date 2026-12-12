@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bap"]={"baporo":[29249,116605,330,1,52,18081],"bapari":[61728,219546],"bappi":[63063]};

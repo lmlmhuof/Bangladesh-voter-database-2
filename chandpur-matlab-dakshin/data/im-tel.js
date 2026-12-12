@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tel"]={"tellecha":[27743,15189,963,3445,5634,32897,7442,39340,29996,8,8607,13327],"tellunecha":[116798],"telu":[123914],"tellocha":[142162]};

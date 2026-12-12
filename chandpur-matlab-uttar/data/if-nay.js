@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nay"]={"nayimo":[76652]};

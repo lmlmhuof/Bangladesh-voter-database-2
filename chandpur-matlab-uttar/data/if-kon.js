@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kon"]={"konordhoro":[38462,1],"konu":[43370,98,512,509],"konika":[91168],"kongoso":[103165],"konoujo":[247895],"kongosho":[274780]};

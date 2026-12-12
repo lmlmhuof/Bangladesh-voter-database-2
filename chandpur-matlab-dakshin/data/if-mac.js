@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mac"]={"machumo":[17053,17865,14825,11048,1046,80230,223,39870,4784,20040],"machuduro":[18928],"machuma":[57383],"machudulo":[65173],"machimo":[122638,1],"machudo":[176973]};

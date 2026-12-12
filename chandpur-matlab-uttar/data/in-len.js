@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:len"]={"lengota":[38417,126],"lenino":[76063]};

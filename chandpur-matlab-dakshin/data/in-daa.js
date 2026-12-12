@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:daa"]={"daaso":[77742,20712]};

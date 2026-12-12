@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:men"]={"mendu":[23926,1,32,5,162880,19282,18890,41108,1,5,30,2170],"menggu":[28693,1,5314,163551,86806],"menochuro":[144489,1153],"mengochu":[171418],"menggukhano":[197377],"mengogu":[278437]};

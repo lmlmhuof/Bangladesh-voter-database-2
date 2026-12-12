@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ake"]={"akekolo":[153691,70256],"akecho":[284180]};

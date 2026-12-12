@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hol"]={"holima":[67160,95841],"holodhoro":[76295]};

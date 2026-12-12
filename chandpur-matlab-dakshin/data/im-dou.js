@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dou"]={"doulotero":[24324,120937,17253,1165,312,364],"doulotuno":[150048,13694]};
