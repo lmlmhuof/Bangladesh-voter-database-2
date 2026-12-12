@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kod"]={"kodorero":[3561,11095,67367,3854,27338,29771,9102,2084,24047,14088,7759],"kodoro":[6677,46430,12336,10125,39396,27528,2773,5,2786,8787],"kodorojano":[71504],"kodorerollecha":[83856],"kodorellecha":[86538,49161],"kodomo":[110537],"kodducho":[141039],"koduso":[160008]};

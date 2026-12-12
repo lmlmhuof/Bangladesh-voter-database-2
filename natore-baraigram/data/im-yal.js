@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:yal"]={"yalu":[20825]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uso"]={"usonai":[342613,50099],"usoma":[386627]};

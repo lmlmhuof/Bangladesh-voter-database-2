@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dal"]={"dallecha":[2412],"dali":[68904,52971,58992,13709,108,140]};

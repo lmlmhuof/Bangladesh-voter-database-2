@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ome"]={"omesho":[41161,52905,232],"omeshochondro":[94297],"omedo":[153938,25799,37661]};

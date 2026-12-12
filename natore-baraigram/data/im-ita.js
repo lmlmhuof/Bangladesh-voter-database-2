@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ita"]={"itajano":[258148,2,2,2]};

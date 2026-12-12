@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bir"]={"birendro":[13354,50803,16550,38369,27190],"bironto":[22540],"birokicho":[60369],"birolalo":[63602,9],"biro":[176685],"biroja":[197667]};

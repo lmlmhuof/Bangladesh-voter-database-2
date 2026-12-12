@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ino"]={"inoda":[39168],"inosano":[45389],"inochano":[59774,104032]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sak"]={"sake":[18556],"sakhera":[18804],"sakoni":[38413],"sakera":[49159,12148,636,57032,32494,142,120],"sakora":[61195],"sakonero":[61884],"sakina":[103326,215,21,26252,58536],"sakurero":[106150],"saki":[111624],"sakhima":[121919],"sakhina":[203908,8133]};

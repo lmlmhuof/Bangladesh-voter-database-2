@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:opa"]={"opar":[7969,21727,173345]};

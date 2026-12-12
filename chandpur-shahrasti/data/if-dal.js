@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dal"]={"dalimo":[13104],"dali":[21575,26434,10639,39918,2041]};

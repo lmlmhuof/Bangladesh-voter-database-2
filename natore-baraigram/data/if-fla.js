@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fla"]={"flansiso":[271364,134090]};

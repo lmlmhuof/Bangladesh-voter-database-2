@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:apt"]={"aptosho":[221080]};

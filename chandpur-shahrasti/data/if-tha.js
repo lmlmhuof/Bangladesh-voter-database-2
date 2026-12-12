@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tha"]={"thakuro":[20590,5342,91212]};

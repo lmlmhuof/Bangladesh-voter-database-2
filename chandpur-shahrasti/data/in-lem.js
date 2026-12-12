@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lem"]={"lemina":[144806,47958]};

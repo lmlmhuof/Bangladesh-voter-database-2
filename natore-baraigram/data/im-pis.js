@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pis"]={"pisila":[247738],"pista":[427630]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:are"]={"arejero":[9845,68519],"areja":[74053,11464],"arefa":[77985,60969,11248],"arero":[87700,59857],"arecha":[97183]};

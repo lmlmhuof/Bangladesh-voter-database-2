@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pri"]={"primaniko":[50931],"prinoyo":[159292],"priyo":[177046,46227,36353,8885,21156,35331,3847,25293,587,2,81800],"priminiko":[350359],"prijo":[355519],"pritisho":[437427]};

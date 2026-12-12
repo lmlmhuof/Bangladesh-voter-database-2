@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rec"]={"rechu":[46984,130,9830]};

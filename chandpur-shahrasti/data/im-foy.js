@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:foy"]={"foyojuno":[44878],"foyorero":[117821,7277,7221],"foyojullecha":[130921,37329],"foyilotullecha":[133442]};

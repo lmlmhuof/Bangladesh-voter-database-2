@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ge"]={"ge":[182256,10990]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:noc"]={"nocha":[18416,21696],"nochuma":[26840,38058,109188,6811],"nochura":[83033],"nochibo":[96894],"nochoro":[128276,13018,14535],"nochuba":[176229]};

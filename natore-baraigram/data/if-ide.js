@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ide"]={"idelo":[12575,201510]};

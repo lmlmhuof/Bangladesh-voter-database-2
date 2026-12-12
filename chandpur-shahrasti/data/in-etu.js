@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:etu"]={"etullecha":[528],"etulo":[6157,29002,556,13216,98445,9066,7423,15705,4112,21047,12205],"etulyaho":[67861],"etullaho":[74174],"etujo":[93876]};

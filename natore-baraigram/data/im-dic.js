@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dic"]={"dicha":[289484,16,6,2,967]};

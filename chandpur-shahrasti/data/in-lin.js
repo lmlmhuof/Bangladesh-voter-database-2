@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lin"]={"lina":[31899,9022,2659,15153,84316,62919],"lini":[101301]};

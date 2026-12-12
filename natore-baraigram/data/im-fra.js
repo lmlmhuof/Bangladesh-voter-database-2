@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fra"]={"fransiliyo":[247840,158017],"fransiso":[247913],"fransika":[269381],"fransiska":[271241,236,30],"fransisoka":[304882]};

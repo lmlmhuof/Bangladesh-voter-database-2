@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gha"]={"ghatu":[22484,74,118219,130191,60381],"ghashi":[80755],"ghasiyo":[82622,2,334,1265],"ghasi":[125137],"ghaturamo":[331000,2],"ghagerosha":[346016],"ghakobo":[420368]};

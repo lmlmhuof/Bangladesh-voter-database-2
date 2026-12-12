@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ore"]={"oresho":[12292,136036,3787],"orecho":[62329,37267,290,76485,25218,95076,34425,2,2],"orejo":[175750],"orejotullaho":[410982],"oredo":[411687]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fad"]={"fadilo":[250701,10837],"fadaro":[276756,85052,59461]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sin"]={"sino":[15972],"singoho":[19220,73754,89,1352,17],"sinu":[21115],"sindu":[22220,41430],"sindhu":[63915,130024,9065]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gui"]={"guiyo":[192338,377,937],"guimono":[251683]};

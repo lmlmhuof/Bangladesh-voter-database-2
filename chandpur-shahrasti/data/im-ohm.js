@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ohm"]={"ohmoli":[22259,40423],"ohmona":[162981]};

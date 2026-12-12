@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fot"]={"fotema":[8830,11260,86384,44050,3579]};

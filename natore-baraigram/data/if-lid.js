@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lid"]={"liduramo":[8627],"lidono":[22925,17,16,34,39,117,786,8416,10555],"lidano":[65207,23090],"lidino":[81313]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rat"]={"rathela":[74927],"rathila":[116010],"ratofulo":[201632,32127],"rati":[348361],"rateka":[361686],"ratika":[361701],"ratuno":[414178,527],"ratifulo":[438419],"rathiyo":[442692],"rathena":[444082]};

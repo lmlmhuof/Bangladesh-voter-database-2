@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sij"]={"sijano":[34455,38020,103511],"sijoratulo":[50197],"sijado":[74338]};

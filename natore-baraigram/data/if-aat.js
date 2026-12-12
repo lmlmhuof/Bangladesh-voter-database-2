@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aat"]={"aattabo":[407259]};

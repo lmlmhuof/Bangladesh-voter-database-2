@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kli"]={"klintono":[269432,6611,6029,23306,101266],"klinotono":[271468,5588]};

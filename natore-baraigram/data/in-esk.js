@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:esk"]={"eskendaro":[61942,67059,122780,32986,150176],"eskeno":[262057,169924]};

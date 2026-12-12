@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tak"]={"takomina":[89938,12231,97452],"takijano":[99100],"takolima":[120500],"takejano":[314032,38231,584,21805,137,1278,2455,1788,2]};

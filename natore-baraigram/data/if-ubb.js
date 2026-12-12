@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ubb"]={"ubbaro":[195513,15443]};

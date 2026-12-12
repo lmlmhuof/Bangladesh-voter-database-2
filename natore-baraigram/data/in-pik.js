@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pik"]={"pikoli":[39654],"pike":[206776,142215,22003,21375,32099],"pikeshono":[304240,6,1,1,3,598,3,2,474],"pikeshano":[356609],"pikulo":[372842]};

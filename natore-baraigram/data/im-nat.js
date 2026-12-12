@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nat"]={"natuno":[24302],"natujano":[167658,85451,181,48,4,130],"natharina":[192774],"natu":[243018,10547],"natijano":[253501],"naterojano":[286128,438],"natero":[286130,2,2,2],"nateka":[325704,538,231,10],"natifono":[370670]};

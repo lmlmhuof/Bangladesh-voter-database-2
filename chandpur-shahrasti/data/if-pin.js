@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pin"]={"pintu":[107226,11475,17876,9648,7453]};

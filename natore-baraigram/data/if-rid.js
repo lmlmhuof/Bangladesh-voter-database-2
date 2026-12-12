@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rid"]={"rido":[221058],"ridu":[246597],"ridrikso":[272801],"ridoyo":[356269]};

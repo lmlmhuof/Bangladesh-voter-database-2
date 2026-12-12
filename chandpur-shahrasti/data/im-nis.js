@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nis"]={"nisa":[103687,112059],"nishu":[141474],"nishato":[210155]};

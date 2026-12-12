@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:di"]={"di":[38670,149621,185]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:loc"]={"lochiyo":[4048],"lochuramo":[8284],"lochimono":[44938,8274,54912,224661],"lochimuddino":[55083,63426,25703],"lochifa":[86355,50000,13766],"lochimo":[204130],"lochimoddino":[293610],"lochibi":[302089]};

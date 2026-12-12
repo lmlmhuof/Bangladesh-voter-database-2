@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ktu"]={"ktusho":[405219,991]};

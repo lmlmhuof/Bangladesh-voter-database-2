@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dos"]={"doshoromo":[24154],"doshorotho":[24166],"doshoroto":[42655,41,131838],"dosho":[177614]};

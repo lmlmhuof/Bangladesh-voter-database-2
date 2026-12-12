@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lek"]={"lekoboro":[6720],"lekomamudo":[40030],"leki":[147361],"leku":[166540],"lekomano":[208624],"lekojaro":[295200],"lekajo":[384815]};

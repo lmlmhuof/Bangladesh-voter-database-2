@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:akr"]={"akramero":[15364,40178,88720],"akramuno":[16109,135296],"akramunollecha":[144309]};

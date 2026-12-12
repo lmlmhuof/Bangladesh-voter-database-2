@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mes"]={"mesero":[1085,9342,83980,47789,33997,206941],"mesobaha":[26143],"meshokato":[302361],"mestako":[312642],"mestari":[344648],"mesokeno":[360049]};

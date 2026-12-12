@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:yin"]={"yinotuno":[201203]};

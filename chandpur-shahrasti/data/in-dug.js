@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dug"]={"dugar":[2293,10838,12798,135033,1566,2772,2325],"dugarpodo":[67623]};

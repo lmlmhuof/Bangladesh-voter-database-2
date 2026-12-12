@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kun"]={"kunjo":[10970],"kunjomohono":[112240,34008,14713,50696],"kunnjo":[155228]};

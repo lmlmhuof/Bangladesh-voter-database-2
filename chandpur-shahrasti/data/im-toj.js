@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:toj"]={"tojura":[4480],"tojjitero":[12709],"tojubero":[57447],"tojjoni":[58427],"tojunellecha":[58495,702],"tojjotero":[58855],"tojuba":[98753],"toji":[130171]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:alt"]={"altaro":[248635,108305,2905,62316]};

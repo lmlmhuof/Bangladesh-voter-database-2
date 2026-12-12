@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ten"]={"teno":[127001,46171,687,43,7777,661,1,13136]};

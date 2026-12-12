@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:run"]={"runtomo":[1385],"runu":[85498],"runo":[106889],"runju":[109089],"runopochado":[169930],"runi":[217906],"runota":[257499],"runa":[262524,132600],"runeno":[362118],"runojano":[383609]};

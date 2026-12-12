@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jur"]={"jurabali":[3563],"jurupodo":[159572],"juro":[174514,5524,1802]};

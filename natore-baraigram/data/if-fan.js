@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fan"]={"fanoki":[160106,35719,19225,12,14166,116765,57053,18,39889],"fanu":[187517],"fanokimolla":[216578],"fansiso":[420870,45,491],"fantu":[423885]};

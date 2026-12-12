@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pod"]={"podma":[2727,10397,13103,70030,71367],"poddharo":[10756],"poduka":[20672],"poddaro":[21472,3959,59877],"podo":[67624]};

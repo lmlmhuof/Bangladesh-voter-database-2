@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fet"]={"fetero":[126083,53027,476,6974,104,16,21,49]};

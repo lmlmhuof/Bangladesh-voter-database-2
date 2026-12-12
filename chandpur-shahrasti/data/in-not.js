@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:not"]={"notara":[113282,68273]};

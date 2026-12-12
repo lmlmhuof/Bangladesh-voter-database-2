@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mar"]={"marufulo":[48105],"maroo":[75890,39010],"maro":[107544],"marufo":[125437,1417,26962,127,34835,15,368,1035],"marofato":[165817],"marupo":[190515,11183]};

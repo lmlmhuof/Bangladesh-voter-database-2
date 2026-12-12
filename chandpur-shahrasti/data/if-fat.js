@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fat"]={"fatulo":[65233,27073,72737],"fateho":[137541],"fatehulo":[155022,12,289],"fatefulo":[171982]};

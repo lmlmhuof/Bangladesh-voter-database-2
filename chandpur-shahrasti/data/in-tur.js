@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tur"]={"turo":[123366],"turino":[139251],"turoki":[185276],"turano":[197226]};

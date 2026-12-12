@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sau"]={"saudiyo":[801],"sauda":[91379],"sauriyo":[416846,1459]};
