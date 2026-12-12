@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:niu"]={"niugi":[410095,74]};

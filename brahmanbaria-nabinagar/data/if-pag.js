@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pag"]={"pagolo":[430142],"pagiro":[471918]};

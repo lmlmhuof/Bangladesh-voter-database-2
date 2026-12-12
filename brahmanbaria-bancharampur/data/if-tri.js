@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tri"]={"tribeni":[53283,158,67,16],"tri":[58303]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:loc"]={"lochomoto":[215991]};

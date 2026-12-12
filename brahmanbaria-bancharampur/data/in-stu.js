@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:stu"]={"stustaro":[140224,21264]};

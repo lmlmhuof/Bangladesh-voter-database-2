@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nod"]={"nodu":[34670],"nodiyo":[56005],"nodugaji":[58678]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uda"]={"udasi":[414898,27,347,163,767,14,5,9,119,17]};

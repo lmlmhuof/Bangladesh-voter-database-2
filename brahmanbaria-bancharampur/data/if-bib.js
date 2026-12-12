@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bib"]={"bibino":[28042,49284,41741,7484,87741,18286,2684],"bibhuti":[53287,71,1747,224982],"bibu":[102155],"bibisono":[111079],"bibi":[152428,58106,42496],"bibhu":[186214,29680],"biboti":[214883],"bibutibhushono":[214889]};

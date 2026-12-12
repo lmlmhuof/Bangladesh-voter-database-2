@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rak"]={"rakhi":[1758],"rakhela":[35013,203771,313],"rakiyo":[57187,48,75503,535,10229,66538,38822],"rakima":[69635,64],"rakhali":[81621,162225],"rakhema":[140339],"rakiba":[152487,34333,20281],"rakhero":[192401],"rakomero":[269339],"rakibo":[278310]};

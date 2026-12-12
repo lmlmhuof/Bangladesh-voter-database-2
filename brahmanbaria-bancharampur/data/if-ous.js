@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ous"]={"oushoni":[214408,148]};

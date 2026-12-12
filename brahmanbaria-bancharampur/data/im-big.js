@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:big"]={"bigorajo":[270],"biganggano":[15747],"bigorajero":[21858],"bigomo":[127393],"bigonacho":[140202]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gal"]={"gali":[174570,178248],"galimo":[249788,156713]};

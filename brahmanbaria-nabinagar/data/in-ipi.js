@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ipi"]={"ipi":[314196,21619]};

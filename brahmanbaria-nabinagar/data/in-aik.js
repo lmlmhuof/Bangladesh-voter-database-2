@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aik"]={"aikulo":[195992,2391,247581,6611,4969]};

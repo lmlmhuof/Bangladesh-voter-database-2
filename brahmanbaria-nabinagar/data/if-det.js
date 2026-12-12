@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:det"]={"dettoyo":[105228,106767,82526,39519]};

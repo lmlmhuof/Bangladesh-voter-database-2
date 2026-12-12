@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tin"]={"tino":[5802,251358,157741],"tinokodo":[49644],"tinu":[180751],"tinotu":[217541],"tinoto":[367188],"tinokori":[415049]};

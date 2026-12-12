@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fen"]={"fensi":[283820],"fenu":[297420,125554],"fenuyo":[302726,1937,459,266,237,142,136248],"fenoyo":[306687],"fenta":[369096]};

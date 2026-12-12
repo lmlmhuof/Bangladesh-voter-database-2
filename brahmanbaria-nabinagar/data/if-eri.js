@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eri"]={"erisho":[60398,274321]};

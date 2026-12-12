@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sac"]={"sachotara":[5362,7245],"sachuno":[74990],"sachono":[188684,56056,37916],"sachunnaharo":[265272]};

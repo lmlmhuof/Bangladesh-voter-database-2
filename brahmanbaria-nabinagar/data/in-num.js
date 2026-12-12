@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:num"]={"numicha":[176244],"numeja":[188156],"numitra":[245308],"numano":[428770,38149]};

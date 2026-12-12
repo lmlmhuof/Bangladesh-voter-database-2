@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lub"]={"lubhisho":[34992],"lubona":[56128,410755],"lubbanero":[66065],"lubojano":[74035],"lubeda":[84462],"lubhona":[91680],"lubhusi":[98251],"lubiso":[99620],"lubobano":[110147],"lubisho":[179534],"lubo":[225516,127006],"lubbu":[264178],"lubiyo":[339322],"lubi":[412171]};

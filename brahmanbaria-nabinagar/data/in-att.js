@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:att"]={"attoliyo":[110951,4],"attoyo":[137198,88880,5861,158064]};

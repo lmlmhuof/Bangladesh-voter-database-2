@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gab"]={"gaburudi":[25883],"gabuddi":[34930,55640,31909,107,561],"gabhoro":[70868],"gabuddhi":[124260],"gaboddi":[154210],"gabo":[155614],"gaboro":[180346],"gaboudi":[448763]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pud"]={"puddaro":[65676,84850,156608,40443],"pudo":[155335],"puddharo":[297606],"puddhya":[297728]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:atn"]={"atnobo":[381760],"atno":[405404,188,45],"atnofokiro":[405588]};

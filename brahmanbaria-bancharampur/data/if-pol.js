@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pol"]={"polasho":[9417,26353,18926,24986,44173,121528,26129],"pollado":[86859],"poltu":[149276,81744,24,22160],"poltono":[237950,68],"polobano":[256959]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bup"]={"bupeso":[417791,569]};

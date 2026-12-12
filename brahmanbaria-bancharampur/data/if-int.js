@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:int"]={"intajo":[51643,5889,550],"intano":[58465]};

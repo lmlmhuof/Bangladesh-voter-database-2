@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:keb"]={"keboriyo":[42249,3698,22810,13700,11250,2011,40311]};

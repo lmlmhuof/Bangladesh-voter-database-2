@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:niu"]={"niuti":[49770,304973],"niuli":[299597],"niula":[300157],"niugi":[410095,74]};

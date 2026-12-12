@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:art"]={"artiko":[321848],"artikunnecha":[339817,2]};

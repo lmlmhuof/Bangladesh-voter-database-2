@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:inc"]={"inchana":[106605,132]};

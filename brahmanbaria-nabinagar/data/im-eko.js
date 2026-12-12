@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:eko"]={"ekotara":[36506,255704],"ekotarero":[60764],"ekolachero":[62152],"ekono":[107751,128252],"ekochano":[190432],"ekotaro":[256296],"ekota":[312652],"eko":[378295],"ekolima":[424130]};

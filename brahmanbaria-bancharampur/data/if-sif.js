@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sif"]={"siforo":[12837,52938,161820],"sifato":[197502,19960],"sifoto":[219147,62239]};

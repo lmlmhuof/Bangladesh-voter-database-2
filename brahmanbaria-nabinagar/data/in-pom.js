@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pom"]={"pompa":[20507,532],"pomila":[41192,394658],"poma":[373382]};

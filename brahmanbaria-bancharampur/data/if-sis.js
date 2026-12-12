@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sis"]={"sisu":[19800,117766]};

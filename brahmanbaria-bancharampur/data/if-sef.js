@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sef"]={"sefoto":[132623,9614,2576],"sefalo":[231973]};

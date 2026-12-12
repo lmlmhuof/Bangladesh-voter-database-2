@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ang"]={"angguro":[27119,37054,56572,23156,64313,641,123,454,256],"anggonoro":[60907],"anggo":[110289],"angogo":[214706]};

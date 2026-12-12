@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jik"]={"jikoso":[18190],"jikorulo":[95802,552],"jikriyo":[192146]};

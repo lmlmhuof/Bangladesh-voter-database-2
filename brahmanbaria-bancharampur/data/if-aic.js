@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aic"]={"aichchali":[28107],"aichalo":[57019],"aichchailla":[69166],"aichchala":[116395],"aichali":[116435,7596,1978,83,580],"aichalla":[160727],"aichana":[235793],"aicho":[255672],"aichala":[269662]};

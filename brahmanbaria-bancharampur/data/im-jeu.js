@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jeu"]={"jeurero":[23770,99687],"jeura":[23904],"jeuro":[78446],"jeuri":[78989,407,130512,45058,539],"jeurennecha":[123627],"jeuno":[131330]};

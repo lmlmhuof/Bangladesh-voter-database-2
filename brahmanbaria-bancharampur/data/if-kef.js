@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kef"]={"kefaitulla":[103601],"kefatullaho":[149022],"kefayo":[216942,42238],"kefato":[265062]};

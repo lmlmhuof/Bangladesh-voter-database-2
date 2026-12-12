@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pur"]={"puruno":[15258],"purobi":[44714],"purno":[54418,22,44391],"puri":[216183],"purna":[221304],"purnochondro":[239597]};

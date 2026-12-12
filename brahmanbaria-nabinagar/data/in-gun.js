@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gun"]={"gunai":[39001,396814],"gunu":[73806],"guno":[97965],"guni":[174488,16901],"gunero":[306998]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aid"]={"aidono":[4491],"aidulo":[37401,108911,64594,11613],"aidilo":[382529,90605],"aida":[399227,38124,17946]};

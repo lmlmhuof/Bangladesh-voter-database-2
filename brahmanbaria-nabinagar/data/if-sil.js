@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sil"]={"silono":[148831,49873],"silimo":[176770,141076],"silamo":[298750]};

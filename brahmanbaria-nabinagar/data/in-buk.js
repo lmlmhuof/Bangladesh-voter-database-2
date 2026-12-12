@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:buk"]={"bukulo":[16602,93604,30142,84120,38925,5602],"bukolo":[398525,72040],"bukodato":[439517]};

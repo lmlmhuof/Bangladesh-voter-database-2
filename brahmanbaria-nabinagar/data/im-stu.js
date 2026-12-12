@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:stu"]={"stumentero":[26197,20,24711,2762],"stustoro":[53694,8,122296],"stumento":[78387,29620,80936,19,15,714,9873,58748,63757,54315,104,5221,4],"stustaro":[96273,285472,31177],"stustarero":[259251],"stumentaro":[376298],"stusosto":[381722],"stustaruno":[412680],"stustero":[431513]};
