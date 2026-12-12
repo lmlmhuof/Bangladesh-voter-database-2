@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:las"]={"lasaro":[224781,17,105,136,3520],"lasomino":[370792]};

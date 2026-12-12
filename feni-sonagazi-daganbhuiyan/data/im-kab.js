@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kab"]={"kaberi":[318633,77]};

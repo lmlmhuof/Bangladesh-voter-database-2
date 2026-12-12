@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rir"]={"rirendro":[83741,243,134429,1]};

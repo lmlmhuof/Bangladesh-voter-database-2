@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nim"]={"nimoni":[7119,31,457,624,121563,4487],"nimolo":[110337],"nimoti":[235347],"nimu":[278951,143040],"nimorla":[346771,2112,1,7869],"nimola":[346844,34380],"nimota":[371873],"nimmorla":[414698],"nimobala":[415137],"nimukhi":[428140],"nimita":[434703,175]};

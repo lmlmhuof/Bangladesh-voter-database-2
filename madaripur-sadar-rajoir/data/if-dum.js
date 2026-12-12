@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dum"]={"dumoki":[172245,17238]};

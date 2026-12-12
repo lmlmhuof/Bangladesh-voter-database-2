@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nay"]={"nayo":[25959,522,132304]};

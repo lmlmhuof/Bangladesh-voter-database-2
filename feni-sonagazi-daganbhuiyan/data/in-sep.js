@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sep"]={"sepulo":[61065],"sepali":[84253,44510,190619,78288,89094,2154],"sepayo":[371972],"sepatulo":[481930]};

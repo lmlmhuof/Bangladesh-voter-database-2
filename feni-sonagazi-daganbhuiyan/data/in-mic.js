@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mic"]={"michila":[149744],"michobaho":[176219,44717,60624,41036,120042,47795,6833],"michoba":[284197]};

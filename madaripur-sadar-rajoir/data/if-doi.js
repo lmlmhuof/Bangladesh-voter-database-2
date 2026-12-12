@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:doi"]={"doiluddino":[42407],"doinoddino":[97686],"doiloddimunsi":[208168],"doiyo":[231832,89133],"doimonto":[232045],"doibondro":[345581],"doibokyo":[353706]};

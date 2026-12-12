@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:apt"]={"aptaroddino":[90570,339024]};

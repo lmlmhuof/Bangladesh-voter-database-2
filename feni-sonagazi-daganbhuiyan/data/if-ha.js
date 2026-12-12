@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ha"]={"ha":[201730,113619]};

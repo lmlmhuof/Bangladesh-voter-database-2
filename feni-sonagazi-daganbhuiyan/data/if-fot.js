@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fot"]={"fotolero":[18320],"fotiko":[19666,550,81593,37,46341,48189,606,87208,82,39830]};

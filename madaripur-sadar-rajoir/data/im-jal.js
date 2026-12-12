@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jal"]={"jaleha":[16537,61786,333635],"jalila":[28082,3223],"jalalo":[46394,110871],"jalimono":[79369,63425],"jalatononecha":[95199],"jalefa":[118008,147845],"jalekha":[155681,275821],"jalani":[173003],"jalanai":[178876],"jalika":[179101],"jalima":[264686],"jalu":[269739],"jala":[319918],"jale":[415821]};

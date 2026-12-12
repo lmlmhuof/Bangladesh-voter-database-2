@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:arc"]={"archona":[103891,169596],"archayyo":[273033]};

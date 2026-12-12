@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pta"]={"ptanto":[338378,1017],"ptanti":[348125,8351,67460]};

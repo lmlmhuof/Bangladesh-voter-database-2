@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ers"]={"ershedali":[68030],"ershedo":[113792,104383],"ersedo":[267337]};

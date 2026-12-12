@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uto"]={"utopola":[246055,104620],"utofolero":[422118,438]};

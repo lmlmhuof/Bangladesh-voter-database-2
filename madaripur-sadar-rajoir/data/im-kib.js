@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kib"]={"kiboriyo":[100028,2910,18811],"kibiyo":[103134],"kibonomiyo":[278821]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ber"]={"berola":[129797,109564,1707,112235,26894],"beroshi":[198510,224878],"bereja":[206304,7273],"beronika":[224408],"beresho":[235088,3957],"beragi":[242192,1339,129699,8990],"beropari":[252497],"bereno":[348381,65785],"berojoni":[353590]};

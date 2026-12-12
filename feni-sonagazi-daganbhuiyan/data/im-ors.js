@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ors"]={"orshchona":[80329,165693]};

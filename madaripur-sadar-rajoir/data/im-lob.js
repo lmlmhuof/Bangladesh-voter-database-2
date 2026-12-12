@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lob"]={"lobina":[11896],"lobholi":[25543],"lobha":[241886,129069,5271,355,332,409],"lobujano":[249201,11],"lobojano":[304786,23515,11,528],"lobe":[309469],"lobano":[313917,106200],"lobonggono":[348225],"lobu":[417236]};

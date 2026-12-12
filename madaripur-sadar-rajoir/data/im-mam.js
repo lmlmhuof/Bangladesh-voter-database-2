@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mam"]={"mamela":[43917,211156,69089,316,50442,13562,58,324,3855,4389,35,2207],"mamula":[57710],"mamochu":[83326],"mamarani":[110977],"mamotajo":[134782],"mamuda":[183400],"mamori":[243786],"mamoli":[351048],"mamurani":[381962],"mamoni":[411456],"mamo":[425505]};

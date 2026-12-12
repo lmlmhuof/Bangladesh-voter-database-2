@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:opa"]={"opaidulo":[12129]};

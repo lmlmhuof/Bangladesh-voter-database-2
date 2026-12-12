@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:leo"]={"leokato":[271595,50236,2],"leokoto":[342041,70169]};

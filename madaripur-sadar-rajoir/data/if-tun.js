@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tun"]={"tuni":[1882],"tunu":[3220,29766,120102,528,52251,65141],"tunotu":[91078],"tuntu":[91110],"tuno":[95819],"tunnu":[131904],"tunchu":[339680],"tuncho":[354912]};

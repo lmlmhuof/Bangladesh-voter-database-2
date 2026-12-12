@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pai"]={"paiko":[12780,738,66,154,15289,371,199070],"pailoto":[337296]};

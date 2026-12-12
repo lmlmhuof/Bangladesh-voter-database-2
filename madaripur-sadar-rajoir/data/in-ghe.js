@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ghe"]={"gheranti":[282930],"gheranto":[291955,11322]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:oro"]={"orofe":[6044,423108],"orochona":[6553],"orofolo":[62545],"orofulo":[62671],"oroni":[65185,116734],"orofuno":[121407],"orofono":[124973],"ororpona":[137331],"orobanu":[196263],"orofatuno":[221340],"orochi":[241062,139],"orotoki":[278656,137982],"oroti":[279026,144435,11023],"oropu":[287301]};

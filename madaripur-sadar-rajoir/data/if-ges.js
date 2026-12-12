@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ges"]={"geso":[136475],"geshto":[303353]};

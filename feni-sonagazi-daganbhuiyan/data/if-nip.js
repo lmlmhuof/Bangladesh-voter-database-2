@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nip"]={"nipendro":[79115,3,1,2997,13436,70572,254027,42539,9],"nipenodro":[96454],"nipu":[103670,393101,647,1294,920],"nipendo":[129108],"nipindo":[129206],"nipundo":[163472],"nipulo":[273442],"niponto":[318845],"nipono":[361170],"nipondro":[454811],"nipoti":[498911,363]};

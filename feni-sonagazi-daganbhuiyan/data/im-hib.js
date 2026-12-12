@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hib"]={"hiboju":[149302,88]};

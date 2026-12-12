@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pus"]={"pushpo":[189135,97],"pushpodhono":[418598]};

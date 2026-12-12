@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nod"]={"nodi":[12511,2856,154809,56878,34142,5817,23685,108131],"nodiyo":[196827,293223],"nodachchero":[268159]};

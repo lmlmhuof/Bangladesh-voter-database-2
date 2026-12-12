@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rec"]={"rechiyo":[14076],"rechona":[163387,52020],"rechalo":[258039,12960]};

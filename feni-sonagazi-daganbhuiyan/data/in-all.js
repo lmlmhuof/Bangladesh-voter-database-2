@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:all"]={"allama":[8638,10328,68631,75196,60528,232,16089]};

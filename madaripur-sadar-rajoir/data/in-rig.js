@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rig"]={"rigano":[163313,73355,52948,28084,6405,70300],"rigyano":[354629]};

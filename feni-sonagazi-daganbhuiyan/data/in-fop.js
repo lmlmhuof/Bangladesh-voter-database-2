@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fop"]={"fopi":[85517,180761],"fopeda":[409663]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sas"]={"sasodiyo":[75555],"sasudo":[175357]};

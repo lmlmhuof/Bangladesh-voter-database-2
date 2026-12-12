@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fak"]={"fakija":[4716,177365,21,1434,289,178131],"fakiyo":[184910]};

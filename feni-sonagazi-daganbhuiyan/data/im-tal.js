@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tal"]={"talukodaro":[96563,798,49,40014,1656],"talebo":[361707,10655,26020],"talima":[452823]};

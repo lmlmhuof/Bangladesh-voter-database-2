@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:edd"]={"eddeko":[64587,144181]};

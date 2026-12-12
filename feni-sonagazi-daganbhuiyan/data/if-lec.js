@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lec"]={"lechumiyo":[114743],"lechu":[226584,25986],"lechanulo":[247980,1,1,1,1]};

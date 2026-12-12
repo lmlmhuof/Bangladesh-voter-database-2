@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rau"]={"rauto":[188724,8195],"raupo":[245901,87245],"raufo":[291451,209,1296,1,1]};

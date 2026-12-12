@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gra"]={"granti":[228222,50961,63761,39744,39077,1451],"grasiyo":[236773,169],"granto":[434360]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bol"]={"bolakutero":[7074],"bolokichero":[22471,140,132736],"bolokinino":[27406],"bolokitero":[46849],"bolokechuro":[61904],"bolokotero":[67677,157544],"bolo":[78834,20465],"bolonti":[96634],"boli":[166480,213046],"bolokiyo":[168814,176669],"bolokisero":[187369],"bola":[259108],"bollobo":[267405],"bolubo":[356780]};

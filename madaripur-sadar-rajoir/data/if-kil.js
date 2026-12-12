@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kil"]={"kilai":[70623,246075]};

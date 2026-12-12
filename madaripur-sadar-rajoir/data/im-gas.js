@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gas"]={"gasbi":[339134,41484],"gasiso":[421400]};

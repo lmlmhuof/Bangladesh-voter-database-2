@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yud"]={"yudhishtiro":[16894,221263,29323,67,14373,11044,63620,789,29712,36732],"yudhistiro":[60141,180416,777,12955,25278,105456],"yudhisto":[183502],"yudhishto":[282386],"yudhi":[284308],"yudhisti":[387066,1031],"yudhishti":[395786]};

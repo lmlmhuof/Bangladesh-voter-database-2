@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nda"]={"ndalano":[125687,107836,47645,22077,20262],"ndajalo":[305994,56465,2],"ndalono":[391494]};

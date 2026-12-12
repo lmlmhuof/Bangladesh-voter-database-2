@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hin"]={"hinu":[30816,20222,73184,17582,45621],"hina":[149779],"hinufa":[152826],"hindolo":[343352]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:huj"]={"hujoroto":[24860],"hujjoto":[27338,65],"hujojako":[35958],"hujjato":[312400]};

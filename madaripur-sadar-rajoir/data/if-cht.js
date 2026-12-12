@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:cht"]={"chttaro":[10335,217573,140467]};

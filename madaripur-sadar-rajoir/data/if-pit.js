@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pit"]={"pitaro":[4615,220106],"pita":[111997],"pitoro":[224539,4129,6590,156,113122,169,433],"pitamboro":[233159,1872],"pitomboro":[237541],"pitomoboro":[237847],"pitisho":[241468,172,42500,374,64561],"pitrirajo":[386479]};

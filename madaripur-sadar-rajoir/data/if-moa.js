@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:moa"]={"moali":[92167],"moado":[118451],"moadaloddino":[164897],"moafulo":[431009]};

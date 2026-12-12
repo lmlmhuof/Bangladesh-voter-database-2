@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jub"]={"jubairo":[4345],"jubayo":[56949,31541],"jubbaro":[209814,88518,7279,447],"jubaidulo":[220715],"jubano":[337118],"jubisto":[421939]};
