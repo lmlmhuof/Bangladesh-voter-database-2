@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mes"]={"mesoba":[6823],"mesi":[45301],"mesobaho":[71786],"mesobairo":[86555,75290],"mesobauro":[111515],"mesero":[338905,50394],"mes":[363235]};

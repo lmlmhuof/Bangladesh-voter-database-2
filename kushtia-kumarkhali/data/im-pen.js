@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pen"]={"penuyo":[67984],"penggi":[71957,107182],"penora":[75751],"peni":[97393,89448,13848,3,1,750,43455,118052],"pengi":[197997],"penirono":[234477,245],"peno":[235270],"pendroni":[314504],"pena":[322605],"penggirono":[344584],"penojera":[375666,96],"penojana":[376135],"penojora":[376441],"penijano":[410607]};

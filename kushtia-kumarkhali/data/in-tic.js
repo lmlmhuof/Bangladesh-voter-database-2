@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tic"]={"tichai":[141846],"ticholima":[144108]};

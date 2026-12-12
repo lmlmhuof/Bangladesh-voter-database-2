@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ror"]={"rormono":[395186]};

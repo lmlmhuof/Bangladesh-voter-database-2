@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bop"]={"bopono":[8439,1]};

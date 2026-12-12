@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ufa"]={"ufajindrono":[10424,400,230547],"ufatullaho":[17869],"ufatuilpo":[53061],"ufa":[53370],"ufajo":[91212,28,2,61,311555],"ufatulpo":[91278],"ufauindrono":[103320]};

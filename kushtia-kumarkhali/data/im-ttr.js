@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ttr"]={"ttriti":[400650]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:isr"]={"israfilo":[80490,202234,91015],"israhilo":[403081]};

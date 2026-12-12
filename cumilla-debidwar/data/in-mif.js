@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mif"]={"mifotahulo":[44342,30229,175257,33339,21541,1921],"mifato":[151669],"mifotafulolo":[341525]};

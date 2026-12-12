@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bun"]={"bunalo":[29488],"bundru":[31984],"bunai":[36705,4481,1462,11146,293756,18535,5791],"bunari":[140647,1430],"bundrupo":[209932],"bundristoro":[302596,1],"bundrodebo":[310626,66],"bundrisboro":[359915],"bundabono":[377758]};

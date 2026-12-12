@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:chn"]={"chno":[159959],"chndu":[273860]};

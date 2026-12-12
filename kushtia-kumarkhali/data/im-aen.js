@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aen"]={"aenggari":[12108],"aenjora":[25700,2601,6156,882,11734,6421,7684,13590,2695,143758,72687],"aenjara":[53486],"aenjayo":[96087],"aengmomo":[179380,1818],"aennocha":[235110]};

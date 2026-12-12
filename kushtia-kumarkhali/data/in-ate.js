@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ate"]={"atejano":[50475,123760,74706],"atefo":[236535],"atennocha":[317769],"ate":[340927]};

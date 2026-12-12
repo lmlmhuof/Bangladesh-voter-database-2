@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:api"]={"apiyo":[112169,160781],"apira":[277307]};

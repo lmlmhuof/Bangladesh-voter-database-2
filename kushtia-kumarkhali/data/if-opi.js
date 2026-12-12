@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:opi"]={"opicho":[36830],"opilo":[37255,12230,56357,42104,9,1143,1631,61908,3438],"opi":[49068,2103,47262,167687],"opiroddino":[52664],"opilindro":[106256],"opiloddino":[148070],"opirindrono":[185818],"opiro":[371779]};

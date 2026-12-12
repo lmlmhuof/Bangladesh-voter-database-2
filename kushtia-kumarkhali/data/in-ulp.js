@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ulp"]={"ulpotyaho":[191978,191]};

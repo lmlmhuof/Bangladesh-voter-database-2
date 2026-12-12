@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ula"]={"ulasho":[107177],"ulaho":[114580]};

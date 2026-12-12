@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gor"]={"gorofano":[19974],"goribo":[20953,12070,157784,118937],"goranggo":[67202],"gori":[111757,165555],"gorochanono":[152778],"gorindo":[158327],"gorupodo":[177281]};

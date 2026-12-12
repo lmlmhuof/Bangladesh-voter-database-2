@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:olu"]={"olumiyo":[2832],"olukulo":[12728],"olu":[221045,980,15151,148011]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mef"]={"mefali":[83782],"mefotahulo":[87989,44058]};

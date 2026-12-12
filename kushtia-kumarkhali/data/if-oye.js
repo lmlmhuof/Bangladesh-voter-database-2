@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oye"]={"oye":[8772,254805,45024]};

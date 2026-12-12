@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pam"]={"pamaniko":[270110,57274]};

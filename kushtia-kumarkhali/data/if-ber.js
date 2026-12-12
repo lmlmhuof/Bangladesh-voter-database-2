@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ber"]={"berosho":[40737],"berono":[51870],"bereto":[181024],"berdha":[299283]};

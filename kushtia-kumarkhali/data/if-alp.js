@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:alp"]={"alpoyo":[24571],"alpungkaro":[42951],"alposo":[65529,100886,15668],"alpu":[197472]};

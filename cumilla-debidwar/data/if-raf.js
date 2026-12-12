@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:raf"]={"rafiko":[54188],"rafikulo":[75262,193058,135288],"rafokato":[181610,1328],"rafi":[212398,61907,53],"rafijo":[277932,63199,2061]};

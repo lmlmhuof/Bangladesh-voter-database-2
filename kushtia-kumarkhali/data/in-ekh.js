@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ekh"]={"ekholachuro":[851,74214,5668,101056],"ekhotiyo":[35685],"ekholacho":[39839,11771,142713,126064,26227],"ekholaso":[272347,47096,27892],"ekholasuro":[302675]};

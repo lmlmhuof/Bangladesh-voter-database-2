@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kap"]={"kaptano":[133413,165280,14],"kapotano":[295414],"kaptono":[298711]};

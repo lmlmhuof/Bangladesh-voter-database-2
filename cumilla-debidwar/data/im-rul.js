@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rul"]={"rulo":[4422,263597,80938,6321,7713]};

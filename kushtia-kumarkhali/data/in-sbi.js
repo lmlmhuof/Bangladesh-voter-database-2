@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sbi"]={"sbikriti":[3001,345646],"sbitto":[157353,221035]};

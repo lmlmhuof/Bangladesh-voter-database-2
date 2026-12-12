@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oin"]={"oindrono":[102022,142154],"oingmoto":[220615]};

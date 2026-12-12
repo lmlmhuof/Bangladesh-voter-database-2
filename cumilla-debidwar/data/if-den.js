@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:den"]={"dentisto":[6879],"denggu":[98003,136006,34859,32697,82435],"denu":[121288,217870,70],"dengogu":[144979,200854],"denatho":[334033]};

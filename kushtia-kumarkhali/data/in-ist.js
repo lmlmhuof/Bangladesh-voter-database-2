@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ist"]={"istungotono":[47263],"istoro":[131004,228352],"istu":[182279,6680]};

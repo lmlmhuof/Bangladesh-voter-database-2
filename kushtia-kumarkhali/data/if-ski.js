@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ski"]={"skindronatho":[71608,18,8],"skino":[73369,1937,138922,34175],"skirino":[141645],"skishtho":[375207,12007]};

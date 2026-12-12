@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:uri"]={"uri":[341477,19174],"uriyo":[397840]};

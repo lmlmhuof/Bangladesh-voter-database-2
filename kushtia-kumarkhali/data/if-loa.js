@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:loa"]={"loai":[160242,769]};

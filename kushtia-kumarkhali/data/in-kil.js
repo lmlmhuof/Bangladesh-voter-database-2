@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kil"]={"killato":[71801],"killota":[348856,30219,5960,34]};

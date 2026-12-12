@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tra"]={"tralino":[6508],"tranchokko":[20965],"trapari":[42628,186398],"tramodi":[69667],"traito":[154378],"traro":[192722],"trajendo":[416385]};

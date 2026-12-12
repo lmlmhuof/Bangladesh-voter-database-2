@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pes"]={"peshokaro":[2982,28997,178202,72279,91776],"pesokarero":[5160,374205],"peshokara":[13885,392,52310,143590,68756],"pesokaro":[42853,262131],"peshokarero":[62272,81455,144890,85610,2312,27946,833],"peshokaruro":[280539],"pesokorero":[281627],"pesokara":[290413],"peshokaruno":[294121],"peskarero":[375497]};

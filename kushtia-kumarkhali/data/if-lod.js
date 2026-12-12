@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lod"]={"lodai":[147148],"lodi":[370450,3,346,452,987]};

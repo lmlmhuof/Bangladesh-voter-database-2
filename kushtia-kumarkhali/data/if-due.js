@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:due"]={"duellapo":[28823],"duelpopo":[136773,141086],"duellafo":[143563],"duellabho":[259034,134191],"duellabo":[370320]};

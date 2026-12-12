@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nsa"]={"nsari":[195697,76935,52058]};

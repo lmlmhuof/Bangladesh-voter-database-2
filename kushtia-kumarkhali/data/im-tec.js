@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tec"]={"techorono":[154647,181016],"techochono":[270072],"techarolo":[306503],"techarono":[306520,312,6709],"techemo":[383184]};

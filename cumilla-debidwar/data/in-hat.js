@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hat"]={"hatemo":[14091,44185],"hatema":[264560],"hatemujjamano":[273816],"hatimo":[284814],"hatero":[396551]};

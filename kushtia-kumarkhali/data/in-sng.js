@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sng"]={"sngmamano":[219910,64886]};

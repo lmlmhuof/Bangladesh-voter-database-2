@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:atr"]={"atrahamo":[142288,52187,10412,18515],"atrahimo":[257370]};

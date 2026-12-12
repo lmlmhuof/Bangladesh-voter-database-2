@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aui"]={"auindrono":[191275,19383]};

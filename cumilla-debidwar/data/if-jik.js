@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jik"]={"jikiro":[28323,2128,56432,217,77242,121542,792,1718]};

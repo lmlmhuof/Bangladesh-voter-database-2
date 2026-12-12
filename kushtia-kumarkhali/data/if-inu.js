@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:inu"]={"inucho":[50254,113850,100959,10746,33751,106229,499],"inupo":[157976],"inuso":[221854]};

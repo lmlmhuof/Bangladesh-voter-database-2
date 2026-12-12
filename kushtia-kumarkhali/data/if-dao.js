@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dao"]={"daori":[115369],"daodo":[157482,50330],"daoyo":[190500]};

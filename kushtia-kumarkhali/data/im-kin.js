@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kin"]={"kinara":[38542,90,1175],"kina":[210137,163833,7841,1],"kinari":[218195]};

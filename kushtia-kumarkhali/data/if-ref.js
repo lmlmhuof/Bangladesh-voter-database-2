@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ref"]={"refajo":[1680,947,669,40,5109,4743,9433,3145,12590,55327,310,1,20,186261,688,535,90742,35196],"refeengmolo":[43139],"refato":[43851],"refano":[66294],"refaengmolo":[147196],"refatullaho":[177207],"refajotulla":[237143],"refatulla":[262973],"refaulo":[277997],"refajouindrono":[282133],"refaye":[350665],"refejo":[406716]};

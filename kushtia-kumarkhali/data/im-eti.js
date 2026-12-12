@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:eti"]={"etimono":[10862,82,18645,220,1,8273,32243,9308,73938,28922,579,515,232460],"etima":[22030],"etipono":[96537],"etimuennocha":[215810],"etimuno":[226811],"etirono":[334553]};

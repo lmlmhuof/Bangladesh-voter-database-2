@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mop"]={"mopno":[12709,1,16973,122405,111564,942,62463,5568],"mopnobasi":[149469],"mopnabala":[327060]};

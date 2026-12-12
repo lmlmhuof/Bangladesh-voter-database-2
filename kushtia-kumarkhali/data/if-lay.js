@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lay"]={"laye":[38722,69551,67957,125013,33559],"layo":[242747]};

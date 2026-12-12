@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:goo"]={"goohoro":[12165,22036,65587,138,95880,91989],"gooro":[140499],"goolo":[278433],"goochulo":[301620],"gooharo":[304441],"goochelo":[390287,475,792],"gooselo":[390707,9025]};

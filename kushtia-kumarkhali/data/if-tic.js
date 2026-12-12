@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tic"]={"tichai":[28578,97958,15300,190024,74650],"ticholamo":[288741]};

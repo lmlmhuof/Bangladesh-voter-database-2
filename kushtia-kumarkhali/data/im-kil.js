@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kil"]={"killota":[385500,44]};

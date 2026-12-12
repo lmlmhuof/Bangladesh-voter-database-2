@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hom"]={"homayo":[103524,110],"homano":[106239,120562],"homeno":[118604,36151,86559,78219,21265,232,81864],"homiduro":[222494],"homidulo":[281780],"homedali":[288517],"homu":[328335],"homaroto":[402679]};

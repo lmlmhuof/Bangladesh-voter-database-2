@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yin"]={"yindro":[165068],"yindrono":[165079,8571,233625]};

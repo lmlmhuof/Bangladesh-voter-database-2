@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:khe"]={"kheyo":[23510],"khedo":[27694],"kheroshedo":[117384,22562],"khetro":[245424],"khelu":[280927,53482,2837,32333],"khedomoto":[305036],"khependro":[331046]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gar"]={"garesho":[109440],"garisho":[116508,94191],"gariso":[225103]};

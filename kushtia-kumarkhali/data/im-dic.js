@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dic"]={"dicharono":[31052]};

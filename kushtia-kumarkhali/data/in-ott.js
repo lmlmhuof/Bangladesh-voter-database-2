@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ott"]={"ottora":[117943]};

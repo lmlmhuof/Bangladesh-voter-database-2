@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nif"]={"nifatulo":[11691],"nifuli":[65610,307424],"nifuja":[65836],"nifajo":[71702,7258,109110,96620,28331,73325,13914],"nifolu":[87889],"nifulo":[142577],"nifajulo":[410483]};
