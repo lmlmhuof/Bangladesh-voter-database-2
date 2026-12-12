@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hot"]={"hotufa":[106605],"hotu":[193770,30950],"hoteja":[288016]};

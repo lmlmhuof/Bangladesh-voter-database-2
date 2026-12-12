@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ko"]={"ko":[100640,5941,43895]};

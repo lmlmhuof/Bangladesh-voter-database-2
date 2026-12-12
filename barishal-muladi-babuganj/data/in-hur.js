@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hur"]={"hure":[49491,65476,34969,96688],"huruno":[56801,39119,98845,24520,21456],"huro":[79766],"hurayo":[86510,176822,49746],"hureja":[94783],"hureno":[135516],"hurejannato":[181853],"huraira":[299246],"hurunnecha":[315877]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oka"]={"okaloddino":[297102,10692,625,520,376,2145,660],"okaloddi":[302798,8461],"okalo":[311725]};

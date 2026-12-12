@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:inc"]={"inchi":[121001,69236]};

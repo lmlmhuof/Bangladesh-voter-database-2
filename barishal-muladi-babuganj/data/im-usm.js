@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:usm"]={"usmatuno":[222049]};

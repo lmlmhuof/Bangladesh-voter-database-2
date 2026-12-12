@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dba"]={"dbayo":[83534],"dba":[160791,155487],"dbahomina":[326543]};

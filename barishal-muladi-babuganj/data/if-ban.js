@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ban"]={"bani":[2854,302598],"banodo":[28050],"banu":[117693,20043,73145],"bano":[154530,145150],"bandari":[198455],"bandrito":[202609],"bando":[259352],"banchoramo":[292007],"bancha":[292089]};

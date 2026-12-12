@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ada"]={"ada":[62508,180,4,292,445,210,20037,208006]};

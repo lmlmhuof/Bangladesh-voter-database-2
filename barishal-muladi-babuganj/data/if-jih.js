@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jih"]={"jihaduro":[24853],"jihadi":[86255,392,506],"jihado":[218887]};

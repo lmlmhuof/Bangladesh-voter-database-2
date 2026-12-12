@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kon"]={"konjuno":[20380],"konti":[26764,16041],"konu":[44892,269136,8782],"konoko":[55532,138620,544],"konjono":[60682],"konoka":[84326],"koncho":[88136],"konchono":[150817,51721,122108],"kondokaro":[180339,113193],"konostofolo":[285182],"koni":[290496],"konomo":[296850],"konnapa":[308990]};

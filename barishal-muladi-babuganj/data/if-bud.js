@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bud"]={"budhai":[849,10631,17950,81335],"buddhi":[5126],"buddhishboro":[5212],"budoi":[9676],"buddhodebo":[123449,55412],"buddo":[170603,49844],"buddino":[178378,11752,94843]};

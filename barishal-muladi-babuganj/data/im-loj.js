@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:loj"]={"lojjatuno":[6321,10119,2,16,15,33,58,1663,19064,25204,4621,149722,12438,27321,11914],"lojjatono":[8053],"lojjoboti":[8912],"lojjatunonecha":[37526],"lojjatunnecha":[38441],"lojja":[161010,2,165902],"lojjajano":[182541],"lojjoti":[196171],"lojjaboti":[250024],"lojjapoti":[250476,20154],"lojituno":[297070]};

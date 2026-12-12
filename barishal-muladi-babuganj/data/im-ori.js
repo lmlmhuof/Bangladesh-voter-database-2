@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ori"]={"ori":[166058],"orinuro":[218824,51579]};

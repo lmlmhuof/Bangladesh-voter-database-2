@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jad"]={"jadobo":[47317,184,71061,5306,5543,5862,26335,1560,20602],"jadebo":[120869],"jadedo":[293959]};

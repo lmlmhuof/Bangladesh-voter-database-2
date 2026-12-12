@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hin"]={"hinggulo":[26868,23,2,840,1867,369,7016],"hingogulo":[31322,4574,38]};

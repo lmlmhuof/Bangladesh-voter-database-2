@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ono"]={"ono":[9410],"onojumano":[84460,155875],"onoju":[130612,36012,17446],"ononto":[140238,21004],"ononya":[250722],"onomana":[270669]};
