@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lai"]={"laicho":[88468,42602,1,1]};

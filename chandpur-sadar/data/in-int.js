@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:int"]={"inta":[74954,221100],"intajo":[108666],"inte":[122915],"inti":[169562],"intono":[241248]};

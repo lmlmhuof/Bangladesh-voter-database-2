@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aal"]={"aali":[126739,245251,6946]};

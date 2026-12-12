@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ane"]={"ane":[15732,22039,114675,52742,76170,117923],"anecho":[50616],"aneo":[60704],"anercho":[395623],"anershto":[395719]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gap"]={"gapparo":[196069,29438,122413]};

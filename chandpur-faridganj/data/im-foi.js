@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:foi"]={"foirodouso":[20298,127904],"foiruno":[25185],"foikuri":[50075],"foiyojollecha":[54395],"foijuro":[58591],"foi":[59381],"foijero":[89277],"foijullecha":[229829],"foito":[359328]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yar"]={"yarino":[25767,28916,3616,12034,340292,24339],"yari":[177540]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hec"]={"hechamoddino":[128095,81]};

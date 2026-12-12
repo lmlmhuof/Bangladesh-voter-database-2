@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ngo"]={"ngo":[99060],"ngomohammodo":[149767]};

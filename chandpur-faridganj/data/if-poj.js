@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:poj"]={"pojoro":[156046],"pojolo":[203072,12558,11960,61508,76395,16464],"pojolohoko":[295170]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sim"]={"simu":[59570,181181,39901]};

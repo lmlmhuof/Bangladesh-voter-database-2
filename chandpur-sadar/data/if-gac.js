@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gac"]={"gacha":[34342,338982,1184,777,1994,1405,26661]};

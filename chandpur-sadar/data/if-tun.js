@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tun"]={"tunu":[30291,85665,3604,145064,56652,113141]};

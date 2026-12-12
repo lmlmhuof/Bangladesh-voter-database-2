@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nto"]={"nto":[26966,1826]};

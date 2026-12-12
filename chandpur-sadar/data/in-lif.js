@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lif"]={"lifulo":[158540],"lifi":[201947,127687]};

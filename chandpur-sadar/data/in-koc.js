@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:koc"]={"kochi":[44039,33292,2452,152068]};

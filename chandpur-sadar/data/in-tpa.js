@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tpa"]={"tpari":[401740]};

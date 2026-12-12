@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:osm"]={"osmita":[15395,25755]};

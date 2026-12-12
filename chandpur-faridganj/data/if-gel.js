@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gel"]={"gelendro":[126995],"gelomano":[391408,77,42]};

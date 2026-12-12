@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pau"]={"pautari":[136092]};

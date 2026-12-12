@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rol"]={"rollima":[59407,1,845],"roli":[92352,690,451,12295,84]};

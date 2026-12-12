@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tro"]={"trokabboro":[57594,175342],"trochohako":[57604],"tro":[57684],"trokabburo":[58436],"trolaha":[59174],"trolahi":[59186],"trohochako":[380899],"troroshado":[381221]};

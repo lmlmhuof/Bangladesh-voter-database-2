@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bou"]={"boulya":[69249,149887],"bouddho":[276076,45231],"bouddo":[282871,28221,10213],"bouddha":[315296],"boudyo":[323513],"boudroko":[378074]};

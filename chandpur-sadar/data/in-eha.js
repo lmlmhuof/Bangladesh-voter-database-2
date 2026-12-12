@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:eha"]={"ehachanulo":[128698],"ehadato":[303013]};

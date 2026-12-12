@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jel"]={"jellecha":[18296,107028,44541,21,25713,38039,52211,2216,27141,5806,26455,32621,1239,6,18700],"jelatuno":[31076],"jelokha":[94924],"jelekha":[121491,223862],"jellatullecha":[174418],"jellisa":[180901],"jelo":[201892],"jellatuno":[257855],"jelobanu":[283486],"jelohojeno":[325233],"jellesa":[399200]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rir"]={"ririshi":[87,1,310,96,6,16052,10,859,294611],"rira":[121633,202899]};

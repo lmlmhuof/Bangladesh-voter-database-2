@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rel"]={"rellesa":[6957],"rellecha":[282342,1404,43047,1163,320,17421,27,39772,102]};

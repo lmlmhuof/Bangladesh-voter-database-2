@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uto"]={"utopolo":[28611,390,68017]};

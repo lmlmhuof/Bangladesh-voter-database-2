@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:doi"]={"doiminti":[7427],"doibyoki":[8553],"doiloto":[218107]};

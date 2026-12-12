@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dri"]={"drishyo":[43387],"drishti":[63241,8347,72852,40018,72252,91241]};

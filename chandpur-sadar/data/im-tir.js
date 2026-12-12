@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tir"]={"tironecha":[111270,19358,233010],"tiro":[393531,9762,7662]};

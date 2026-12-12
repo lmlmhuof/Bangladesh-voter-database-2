@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nse"]={"nsecha":[33344],"nseholota":[158473,55862]};

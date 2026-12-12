@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:per"]={"perodauso":[138747,169177],"perodousho":[138928],"perodoushi":[220288]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:opu"]={"opuri":[114010],"opu":[120838,171626,83231,23,515],"opuriro":[317376]};

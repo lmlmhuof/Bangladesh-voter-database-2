@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ar"]={"ar":[90527,1017,13]};

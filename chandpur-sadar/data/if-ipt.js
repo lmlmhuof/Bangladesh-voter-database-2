@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ipt"]={"iptajulo":[50627,20]};

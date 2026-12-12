@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rin"]={"rino":[18391],"rintu":[25978,278254],"ringoku":[42960,76]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mec"]={"mechobahuro":[5100,170,1,95],"mechobaho":[11652,252900,1389,460,34999,385,11706],"mechero":[16440,38979,72382,14120,96967,1504,14179,41112,149],"mechori":[46682],"mechoba":[88874,245042],"mechobahulo":[164719],"mechofa":[220556],"mechiro":[229949,3674,4797,860,3522],"mechobauddino":[307406]};

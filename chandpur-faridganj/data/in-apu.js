@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:apu"]={"apuri":[235374,64322],"apurero":[242573,36234,9575,281,15866,9789,14691],"apura":[285722],"apuriro":[299450,17317],"apureno":[307781],"apurellecha":[344437]};

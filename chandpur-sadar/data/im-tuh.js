@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tuh"]={"tuhino":[40210,5042,144452,10856,14762,4096,200297,1072,5104],"tuhina":[76711,60910,23],"tuhurullesa":[231473],"tuhida":[294219]};

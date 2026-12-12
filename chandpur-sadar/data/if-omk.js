@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:omk"]={"omkaro":[48034,9567]};

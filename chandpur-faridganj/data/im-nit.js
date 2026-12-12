@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nit"]={"nityo":[27572,213269,131194],"nithuro":[35869,204990],"nitu":[165042,133076,39,129],"nityobasi":[176551],"nita":[297038,2],"niti":[317751]};

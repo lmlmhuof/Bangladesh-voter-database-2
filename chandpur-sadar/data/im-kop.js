@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kop"]={"kopiruno":[189155],"kopurluno":[279706],"kopulillecha":[283613,1,100199],"kopurlo":[325072],"kopurli":[333918],"kopurro":[377978],"kopurono":[388321]};

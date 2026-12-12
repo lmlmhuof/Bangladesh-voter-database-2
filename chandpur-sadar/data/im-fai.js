@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fai"]={"faija":[86436],"faichuni":[113611],"faima":[260138,15416,43963,229,4868,5766,27211],"faijuno":[340918],"faichuno":[390123],"faimuna":[440734]};

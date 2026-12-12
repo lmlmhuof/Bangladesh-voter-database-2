@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ngo"]={"ngokoro":[45550,311486],"ngoka":[268754,34142]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yon"]={"yongegoshboro":[99951],"yonjeshboro":[141291,50024,191102],"yonggeshboro":[254732],"yonu":[375497]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:omo"]={"omorika":[28192,200736],"omorero":[47651,1,143238,61062],"omoda":[49953],"omoro":[105945,140630],"omora":[152024],"omorellecha":[161051],"omojito":[161118],"omorita":[161123,192409],"omori":[170999,1,45],"omono":[236621],"omotero":[276547],"omola":[291286,845,65224,38277],"omortyo":[360339]};

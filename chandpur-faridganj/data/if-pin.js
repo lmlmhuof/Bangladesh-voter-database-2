@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pin"]={"pintu":[45899,215099,87861],"pinotu":[155341,197729],"pinojiro":[283388,1528,3707,34322],"pinjiro":[289434,27890],"pingoku":[354452],"pinaro":[395626,2],"pintino":[395630],"pinteno":[398025]};

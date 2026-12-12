@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sht"]={"shtipino":[397205]};

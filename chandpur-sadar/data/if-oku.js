@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oku"]={"okulo":[27063,21666,174711],"okuro":[69142,31288,123046]};

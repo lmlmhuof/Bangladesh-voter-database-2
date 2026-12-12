@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hpa"]={"hpa":[25734],"hpai":[26467,628]};

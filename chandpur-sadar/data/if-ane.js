@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ane"]={"aneae":[106349,138660],"anedino":[125037],"ane":[290465]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ant"]={"anto":[745,14366],"anti":[270062],"antu":[335643]};

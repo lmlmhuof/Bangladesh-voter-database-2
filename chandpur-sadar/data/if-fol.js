@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fol"]={"folo":[4876,27872,707,43774],"foladi":[35618],"foli":[72918,900],"folonotoro":[116565],"foluro":[225371],"follado":[260907,1142],"fololulo":[303090],"folomotoro":[343120]};

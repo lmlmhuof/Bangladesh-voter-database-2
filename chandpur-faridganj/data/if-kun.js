@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kun"]={"kunojoto":[23846],"kunjeshboro":[25905,8048],"kundu":[25983,245023],"kunjo":[32353,81777,1384,125374,29329,13,104584,9957],"kunderoshboro":[33951],"kunjumohono":[96783],"kunu":[131423,101187],"kunjono":[194968],"kunjomohono":[203452,170784,575],"kunju":[240881,29037],"kunjolalo":[288649],"kuntolo":[317293],"kuni":[345763]};

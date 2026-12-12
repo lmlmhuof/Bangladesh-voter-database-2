@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nop"]={"nopuro":[92198,175936],"nopti":[264332,25301,194]};

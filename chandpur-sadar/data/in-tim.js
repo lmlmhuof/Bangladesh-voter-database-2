@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tim"]={"timiro":[48887,103521,12949,39591,71383],"tima":[120963,156670]};

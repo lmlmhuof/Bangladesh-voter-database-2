@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tot"]={"tothapi":[41410],"totini":[50558,206176],"totono":[157286],"totulo":[204919]};

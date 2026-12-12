@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ull"]={"ulloti":[17986,154,4238,218859,52,20],"ullecha":[45653],"ullotunecha":[87204],"ullotero":[93930,337,35],"ullotillecha":[96110],"ullaho":[119824,283894],"ulla":[296711,124363],"ullotonecha":[368540]};

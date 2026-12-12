@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ong"]={"onggorajo":[17064,24917,181408,17463,13025,144413],"ongokaro":[17712,380479,310],"ongokuro":[22294],"onggo":[253546,332],"onggonorajo":[398205]};

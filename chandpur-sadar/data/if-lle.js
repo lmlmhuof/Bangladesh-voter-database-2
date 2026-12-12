@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lle"]={"llecha":[16945,358379]};

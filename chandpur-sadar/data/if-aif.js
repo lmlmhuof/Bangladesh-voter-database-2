@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aif"]={"aifa":[221485,41231]};
